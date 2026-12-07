@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI知財ヘルスチェック｜AIスタートアップのための知財顧問</title>
-<meta name="description" content="機械学習の博士で、弁理士としてAI発明を扱ってきた専門家が、AIスタートアップの埋もれた発明を掘り出し、資金調達に耐える知財の土台をつくります。初回60分の診断は無料。">
-<meta property="og:title" content="AI知財ヘルスチェック｜AIスタートアップのための知財顧問">
-<meta property="og:description" content="そのAI技術、次の資金調達で「知財ゼロ」と書かれませんか。初回60分の診断は無料です。">
+<title>AIスタートアップの知財顧問｜弁理士 藤田 肇</title>
+<meta name="description" content="AI企業で知財チームを立ち上げた弁理士・藤田肇が、経営者・CTOと、特許にする技術や社内に残すノウハウを整理します。創業期からの無料診断、単発のご相談、VCからの投資前後のご相談を受け付けています。">
+<meta property="og:title" content="AIスタートアップの知財顧問｜弁理士 藤田 肇">
+<meta property="og:description" content="何を特許にして、何を社内に残すか。AI企業で知財チームを立ち上げた弁理士が、経営者・CTOと守る技術の優先順位を決めます。初回のオンライン診断は60分無料です。">
 <meta property="og:type" content="website">
 <meta property="og:image" content="img/profile.webp">
 <meta name="google-site-verification" content="6ueosxexZlpBUoHAaNpLEs33JswT9rp6tNXDwrUfwJo" />
@@ -108,6 +108,7 @@ h1 {
 .lead { color: var(--muted); font-size: clamp(15px, 1.6vw, 17px); max-width: 34em; }
 .hero-cta { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 36px; }
 .hero-note { margin-top: 14px; font-size: 13px; color: var(--muted); }
+.hero-note a { color: var(--accent); text-decoration: underline; text-underline-offset: .25em; }
 
 .portrait { position: relative; aspect-ratio: 1 / 1.08; }
 .portrait .ring {
@@ -175,7 +176,6 @@ h2 { font-family: var(--display); font-weight: 900; font-size: clamp(26px, 3.6vw
 .why .tag { font-family: var(--mono); font-size: 12px; color: var(--accent-2); letter-spacing: .1em; }
 .why h3 { font-family: var(--display); font-size: 24px; margin: 10px 0 12px; }
 .why p { color: var(--muted); font-size: 15px; }
-.why-foot { text-align: center; margin-top: 34px; font-family: var(--display); font-size: clamp(18px, 2.2vw, 22px); font-weight: 700; }
 
 /* services */
 .services { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
@@ -190,6 +190,8 @@ h2 { font-family: var(--display); font-weight: 900; font-size: clamp(26px, 3.6vw
 .svc li { padding-left: 28px; position: relative; font-size: 15px; }
 .svc li::before { content: ""; position: absolute; left: 0; top: .55em; width: 16px; height: 16px; border-radius: 50%; background: var(--grad); mask: radial-gradient(circle, transparent 3px, #000 3.5px); }
 .svc-note { margin-top: 20px; color: var(--muted); font-size: 13px; }
+.svc .btn { margin-top: 20px; }
+#vc { scroll-margin-top: 80px; }
 
 /* flow */
 .flow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; counter-reset: step; position: relative; }
@@ -291,6 +293,7 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
     <nav>
       <a href="#problems">課題</a>
       <a href="#services">サービス</a>
+      <a href="#vc">VCの方へ</a>
       <a href="#profile">プロフィール</a>
       <a href="#faq">FAQ</a>
       <a href="https://docs.google.com/forms/d/e/1FAIpQLSffTV4qhSYos24-Py_qEd6MaBuR6dvAGXlVuCKX2nZV-EKG_A/viewform" class="btn sm" target="_blank" rel="noopener">無料診断</a>
@@ -304,14 +307,14 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
   <div class="wrap">
     <div class="hero-grid">
       <div>
-        <span class="eyebrow reveal"><span class="dot"></span>FOR AI STARTUPS — SERIES A / B</span>
-        <h1 class="reveal">そのAI技術、<br>次の資金調達で<br><span class="grad-text">「知財ゼロ」</span>と<br>書かれませんか。</h1>
-        <p class="lead reveal">機械学習の博士で、弁理士としてAI発明を扱ってきた専門家が、コードと実験の中に埋もれた発明を掘り出し、資金調達に耐える知財の土台をつくります。</p>
+        <span class="eyebrow reveal"><span class="dot"></span>AIスタートアップの知財顧問</span>
+        <h1 class="reveal">何を特許にして、<br><span class="grad-text">何を社内に残すか。</span></h1>
+        <p class="lead reveal">AI企業で知財チームを立ち上げた弁理士・藤田肇が、経営者・CTOと一緒に、限られた予算で守る技術の優先順位を決めます。創業期からご相談いただけます。</p>
         <div class="hero-cta reveal">
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLSffTV4qhSYos24-Py_qEd6MaBuR6dvAGXlVuCKX2nZV-EKG_A/viewform" class="btn" target="_blank" rel="noopener">無料で診断を受ける <span class="arrow">&rarr;</span></a>
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSffTV4qhSYos24-Py_qEd6MaBuR6dvAGXlVuCKX2nZV-EKG_A/viewform" class="btn" target="_blank" rel="noopener">60分の無料診断を申し込む <span class="arrow">&rarr;</span></a>
           <a href="#services" class="btn ghost">サービス内容を見る</a>
         </div>
-        <p class="hero-note reveal">初回60分の「AI知財ヘルスチェック」は無料です。</p>
+        <p class="hero-note reveal"><a href="#vc">投資先の知財について相談したいVCの方へ</a></p>
       </div>
       <div class="portrait reveal">
         <div class="ring"></div>
@@ -335,24 +338,23 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
   <div class="wrap">
     <div class="sec-head reveal">
       <div class="sec-label">PROBLEMS</div>
-      <h2>こんな状態ではありませんか。</h2>
-      <p>シリーズA〜Bのスタートアップで、よく見かける3つの状態です。どれか1つでも当てはまれば、次の資金調達のデューデリジェンスで指摘される可能性があります。</p>
+      <h2>経営者・CTOからのご相談例</h2>
     </div>
     <div class="cards3">
       <div class="card reveal">
         <div class="num">01</div>
-        <h3>発明が埋もれている</h3>
-        <p>コードや実験の中に特許になる工夫があるのに、誰も拾っていない。気づいたときには論文や製品で公開済みになっている。</p>
+        <h3>共同研究で、どこまで技術を開示するか</h3>
+        <p>大学との初回打ち合わせが近い。学習データの作り方やモデルの工夫のうち、相手と共有する情報と社内に残すノウハウを整理したい。</p>
       </div>
       <div class="card reveal">
         <div class="num">02</div>
-        <h3>何を出願すべきか分からない</h3>
-        <p>全部は出せない。でも、事業にとってどれが本当に守るべき技術なのか、優先順位を決める人がいない。</p>
+        <h3>今期の知財予算をどこに使うか</h3>
+        <p>開発チームから出願候補が3件挙がった。次の製品に欠かせない技術はどれか、競合にまねされやすいのはどれかを見て、予算の使い道を決めたい。</p>
       </div>
       <div class="card reveal">
         <div class="num">03</div>
-        <h3>知財の担当者がいない</h3>
-        <p>専任を雇うほどの規模ではなく、CTOの頭の片隅で後回しになっている。職務発明規程も手つかずのまま。</p>
+        <h3>技術の強みを投資家にどう説明するか</h3>
+        <p>資金調達に向けて「他社が同じ製品を作れない理由」を聞かれた。特許で守っている部分と、データや運用のノウハウが支えている部分を説明したい。</p>
       </div>
     </div>
   </div>
@@ -363,7 +365,8 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
   <div class="wrap">
     <div class="sec-head reveal">
       <div class="sec-label">WHY ME</div>
-      <h2>AI、特許、事業。<br>3つを1人で分かる知財顧問です。</h2>
+      <h2>経営陣と方針を決め、<br>出願を担う特許事務所につなぎます。</h2>
+      <p>たとえば新製品の発表前なら、開発チームから技術の要点を聞き、経営陣と出願の優先順位を決めます。特許事務所には、守りたい機能とその理由、製品の公開予定日を伝えます。事務所が出願書類を作成し、私はその内容が事業の狙いに合っているかを確認します。</p>
     </div>
     <div class="why reveal">
       <div>
@@ -382,7 +385,6 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
         <p>CTO直下で研究組織を率い、現在はAIコンサルタントとして事業を支援。「何を守れば企業価値が上がるか」から逆算します。</p>
       </div>
     </div>
-    <p class="why-foot reveal">だから、<span class="grad-text">「出せる特許」ではなく「効く特許」</span>を選べます。</p>
   </div>
 </section>
 
@@ -391,11 +393,11 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
   <div class="wrap">
     <div class="sec-head reveal">
       <div class="sec-label">SERVICES</div>
-      <h2>まずは無料診断から。<br>必要なら、月額顧問で伴走します。</h2>
+      <h2>ご相談内容と料金</h2>
     </div>
     <div class="services">
       <div class="svc featured reveal">
-        <span class="pill">まずはこちら</span>
+        <span class="pill">自社の現状を知りたい方</span>
         <h3>AI知財ヘルスチェック</h3>
         <div class="price">無料<small>／オンライン60分</small></div>
         <ul>
@@ -404,6 +406,14 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
           <li>48時間以内にA4で3枚の報告書をお届け</li>
           <li>現状評価5項目、発明候補トップ3、90日でやること3つ</li>
         </ul>
+        <p class="svc-note">報告書の受け取りまで無料です。診断だけでもご利用いただけます。</p>
+      </div>
+      <div class="svc reveal">
+        <span class="pill">テーマを絞って相談したい方</span>
+        <h3>単発のご相談</h3>
+        <p>たとえば次の資金調達までに、投資家に示す知財資料を整理したいとき。今ある資料をもとに、説明できる技術の強みと、追加で確認する項目を洗い出します。</p>
+        <p class="svc-note">ご相談のテーマと希望時期をお知らせください。作業範囲・納品物・費用を個別にご案内します。</p>
+        <a class="btn ghost" href="mailto:hajime.fujita@gmail.com?subject=%E5%8D%98%E7%99%BA%E3%81%AE%E7%9F%A5%E8%B2%A1%E7%9B%B8%E8%AB%87">単発案件をメールで相談する</a>
       </div>
       <div class="svc reveal">
         <span class="pill">伴走プラン</span>
@@ -414,9 +424,16 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
           <li>出願の優先順位と特許ポートフォリオの方針を決める</li>
           <li>職務発明規程や共同研究契約の整備</li>
           <li>Slackでの随時相談</li>
-          <li>提携特許事務所のディレクションとレビュー</li>
+          <li>特許事務所への依頼内容の整理と出願書類のレビュー</li>
         </ul>
-        <p class="svc-note">最低契約期間6か月。出願費用は提携特許事務所の費用として別途かかります。</p>
+        <p class="svc-note">最低契約期間は6か月（総額180万円・税別）です。出願費用は別途かかります。</p>
+      </div>
+      <div id="vc" class="svc reveal">
+        <span class="pill">VCの方へ</span>
+        <h3>投資前・投資後の知財相談</h3>
+        <p>投資前の知財デューデリジェンスでは、候補先の技術責任者に何を聞くか。投資後は、専任担当者がいない会社で誰が知財の判断を担うか。VCのご担当者から直接ご相談いただけます。</p>
+        <p class="svc-note">検討段階と確認したいことをお知らせください。初回のメールに投資先名や未公開の技術情報は不要です。</p>
+        <a class="btn ghost" href="mailto:hajime.fujita@gmail.com?subject=VC%E3%81%8B%E3%82%89%E3%81%AE%E7%9F%A5%E8%B2%A1%E7%9B%B8%E8%AB%87">VCとしてメールで相談する</a>
       </div>
     </div>
   </div>
@@ -427,13 +444,13 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
   <div class="wrap">
     <div class="sec-head reveal">
       <div class="sec-label">FLOW</div>
-      <h2>進め方</h2>
+      <h2>無料診断の進め方</h2>
     </div>
     <div class="flow">
-      <div class="step reveal"><div class="circle">01</div><h3>お申し込み</h3><p>質問票（12問・約5分）に答えて、日程を選ぶ</p></div>
+      <div class="step reveal"><div class="circle">01</div><h3>お申し込み</h3><p>質問票（約5分）に回答。内容を拝見し、メールで日程をご案内します</p></div>
       <div class="step reveal"><div class="circle">02</div><h3>無料診断</h3><p>オンラインで60分</p></div>
       <div class="step reveal"><div class="circle">03</div><h3>報告書</h3><p>48時間以内にお届け</p></div>
-      <div class="step reveal"><div class="circle">04</div><h3>ご提案</h3><p>必要と判断した場合のみ、顧問プランをご提案</p></div>
+      <div class="step reveal"><div class="circle">04</div><h3>診断のあと</h3><p>ご希望に応じて、単発で依頼したい課題や継続支援の進め方をご相談いただけます</p></div>
     </div>
   </div>
 </section>
@@ -488,8 +505,8 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
     </div>
     <div class="faq">
       <details class="reveal"><summary>秘密は守られますか？</summary><p>診断の前に秘密保持契約を結べます。お預かりした情報は、診断と報告書の作成にだけ使います。</p></details>
-      <details class="reveal"><summary>特許の出願もお願いできますか？</summary><p>出願書類の作成と代理は、提携する特許事務所が行います。私は何を出願するかの判断と、事務所とのやり取りのディレクションを担います。</p></details>
-      <details class="reveal"><summary>どんな会社が対象ですか？</summary><p>AIや独自技術を事業の中心に置く、シリーズA〜B前後のスタートアップです。</p></details>
+      <details class="reveal"><summary>すでに特許事務所に依頼しています。何を相談できますか？</summary><p>今の事務所に出願を依頼する前に、守りたい製品の機能、使える予算、公開までの期限を一緒に整理できます。出願書類の作成や代理を依頼したい場合は、提携特許事務所もご案内できます。</p></details>
+      <details class="reveal"><summary>シード期で特許がまだありません。相談できますか？</summary><p>はい。創業期から成長期まで、AIや独自技術を事業の中心に置くスタートアップが対象です。最初の製品発表や共同研究の前でもご相談いただけます。</p></details>
       <details class="reveal"><summary>無料診断のあとに営業されますか？</summary><p>顧問プランは、診断で必要と判断した場合にだけご提案します。診断だけで終わっても問題ありません。</p></details>
     </div>
   </div>
@@ -500,8 +517,8 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
   <div class="wrap">
     <div class="final-box reveal">
       <div class="sec-label" style="justify-content:center">FREE HEALTH CHECK</div>
-      <h2>次の資金調達の前に、<br><span class="grad-text">知財の弱点</span>を確かめておきませんか。</h2>
-      <p>60分のオンライン診断で、発明候補と、90日でやるべきことをお渡しします。</p>
+      <h2>自社の技術を守るために、<br><span class="grad-text">次の90日で何をするか。</span></h2>
+      <p>60分のオンライン診断で、技術と事業の状況を伺います。発明候補と優先して取り組む3項目を、48時間以内に報告書でお届けします。</p>
       <a href="https://docs.google.com/forms/d/e/1FAIpQLSffTV4qhSYos24-Py_qEd6MaBuR6dvAGXlVuCKX2nZV-EKG_A/viewform" class="btn" target="_blank" rel="noopener">無料診断を申し込む <span class="arrow">&rarr;</span></a>
       <p class="limit">診断は月に3社までの受け付けです。</p>
     </div>
